@@ -1,0 +1,22 @@
+{
+    "name" : "ProDucktivity",
+    "description" : "Base level extension",
+    "version" : "1.0",
+    "manifest_version" : 3,
+    "action" : {
+        "default_popup" : "popup/duck.html",
+        "default_icon" : "images/duck.png"
+    },
+    "content_scripts" : [
+        {
+            "js" : ["scripts/content.js"],
+            "matches" : ["<all_urls>"]
+        }
+    ],
+    "web_accessible_resources" : [
+        {
+            "resources" : ["images/*"],
+            "matches" : ["<all_urls>"]
+        }
+    ]
+}
