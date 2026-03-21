@@ -57,7 +57,9 @@
             bottom: "16px",
             height: "100px",
             width: "100px",
-            zIndex: "2147483647"
+            zIndex: "2147483647",
+            pointerEvents: "none",
+            userSelect: "none"
         });
     }
 
