@@ -9,7 +9,7 @@
 
         const duck = document.createElement("img");
         // must use chrome.runtime.getURL because its a chrome extension
-        duck.src = chrome.runtime.getURL("images/duck.png");  
+        duck.src = chrome.runtime.getURL("images/duck_100.png");  
         duck.id = DUCK_ID;
         duck.alt = "Productivity Duck Image";
 

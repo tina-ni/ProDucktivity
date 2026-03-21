@@ -5,7 +5,7 @@
     "manifest_version" : 3,
     "action" : {
         "default_popup" : "popup/duck.html",
-        "default_icon" : "images/duck.png"
+        "default_icon" : "images/duck_100.png"
     },
     "content_scripts" : [
         {
