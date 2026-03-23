@@ -3,6 +3,7 @@
     "description" : "Base level extension",
     "version" : "1.0",
     "manifest_version" : 3,
+    "permissions" : ["storage"],
     "action" : {
         "default_popup" : "popup/duck.html",
         "default_icon" : "images/duck_100.png"

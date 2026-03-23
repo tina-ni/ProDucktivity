@@ -1,0 +1,50 @@
+/* Keep popup layout centered and compact. */
+body {
+  width: 220px;
+  margin: 0;
+  padding: 16px;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  background: #f7fafc;
+  color: #1f2937;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+/* Keep duck preview centered with a fixed size. */
+.duck-preview {
+  width: 100px;
+  height: 100px;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+/* Center status text and keep it on one line. */
+#duck-status {
+  margin: 0 auto 12px;
+  font-size: 13px;
+  text-align: center;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+/* Make button just a bit wider than the duck preview. */
+#toggle-duck {
+  display: block;
+  width: 120px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #0f766e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#toggle-duck:hover {
+  background: #115e59;
+}
